@@ -73,7 +73,7 @@ Deleted: Catalog.Основной.Form.ФормаСписка.Form
 
 ## Источники
 
-- Постановка и тестирование: [Casey](sergei.s.kondakov@gmail.com)
+- Постановка и тестирование: [Сергей Кондаков](mailto:sergei.s.kondakov@gmail.com)
 - Генерация кода: [Claude Sonnet 5.5 от Anthropic](https://claude.com/)
 - Генерация описания: [Claude Sonnet 5.5 от Anthropic](https://claude.com/)
 
